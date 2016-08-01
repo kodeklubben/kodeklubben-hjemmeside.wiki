@@ -6,7 +6,7 @@ Ubuntu 14.04 or Ubuntu 16.04 with NGINX, MySQL and Node
 Follow Step 1, Step 2 and Step 3 from https://www.digitalocean.com/community/tutorials/how-to-deploy-a-symfony-application-to-production-on-ubuntu-14-04
 
 ### Set Folder Permissions
-(You may need to create these folders if they don't exist already)
+(You may need to create these folders if they don't already exist)
 
 Change 'kodeklubben' with the project directory.
 ```
