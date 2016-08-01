@@ -7,6 +7,8 @@ Follow Step 1, Step 2 and Step 3 from https://www.digitalocean.com/community/tut
 
 ### Set Folder Permissions
 (You may need to create these folders if they don't exist already)
+
+Change 'kodeklubben' with the project directory.
 ```
 cd /var/www
 sudo setfacl -R -m u:www-data:rwX kodeklubben/app/cache kodeklubben/app/logs kodeklubben/web/img/club
