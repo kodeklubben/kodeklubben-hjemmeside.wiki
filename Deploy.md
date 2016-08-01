@@ -25,6 +25,8 @@ sudo setfacl -dR -m u:www-data:rwX kodeklubben/app/cache kodeklubben/app/logs ko
 #### 4. Install project dependencies and configure database and mail server
 `SYMFONY_ENV=prod composer install --no-dev --optimize-autoloader`
 
+(If composer times out increase the timeout duration: `export COMPOSER_PROCESS_TIMEOUT=3600`)
+
 #### 5. Create the database schema
 `php app/console doctrine:schema:create --env=prod`
 
