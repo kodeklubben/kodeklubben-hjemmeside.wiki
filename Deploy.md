@@ -33,7 +33,7 @@ sudo setfacl -dR -m u:www-data:rwX kodeklubben/app/cache kodeklubben/app/logs ko
 #### 6. Clear cache
 `php app/console cache:clear --env=prod --no-debug`
 
-#### 7. (Optional) Load fixture data to database
+#### 7. (Optional) Load fixtures (dummy data) to database
 `php app/console doctrine:fixtures:load --env=prod`
 
 #### 8. Install assets
@@ -54,7 +54,11 @@ Install PHP-FPM
 Follow Step 6 from https://www.digitalocean.com/community/tutorials/how-to-deploy-a-symfony-application-to-production-on-ubuntu-14-04#step-6-—-setting-up-the-web-server
 
 ### Done
-The website should now be running
+The website should now be running.
+
+If fixtures were loaded to database:
+- Admin email: admin@mail.no
+- Admin password: 1234
 
 ### Problems?
 See http://symfony.com/doc/current/deployment/tools.html
