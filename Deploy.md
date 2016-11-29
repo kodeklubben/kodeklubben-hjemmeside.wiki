@@ -51,7 +51,7 @@ sudo setfacl -dR -m u:www-data:rwX kodeklubben/app/cache kodeklubben/app/logs ko
 
 ### Setting Up the Web Server
 Install PHP-FPM
-`sudo apt-get install php5-fpm`
+`sudo apt-get install php7.0-fpm`
 
 Follow Step 6 from https://www.digitalocean.com/community/tutorials/how-to-deploy-a-symfony-application-to-production-on-ubuntu-14-04#step-6-—-setting-up-the-web-server
 
