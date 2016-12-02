@@ -11,8 +11,8 @@ Follow Step 1, Step 2 and Step 3 from https://www.digitalocean.com/community/tut
 Change 'kodeklubben' with the project directory.
 ```
 cd /var/www
-sudo setfacl -R -m u:www-data:rwX kodeklubben/app/cache kodeklubben/app/logs kodeklubben/web/img/club
-sudo setfacl -dR -m u:www-data:rwX kodeklubben/app/cache kodeklubben/app/logs kodeklubben/web/img/club
+sudo setfacl -R -m u:www-data:rwX kodeklubben/app/cache kodeklubben/app/logs kodeklubben/web/img/club kodeklubben/app/data
+sudo setfacl -dR -m u:www-data:rwX kodeklubben/app/cache kodeklubben/app/logs kodeklubben/web/img/club kodeklubben/app/data
 ```
 
 ### Setting Up the Application
